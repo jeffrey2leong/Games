@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A bug in Eclipse Saga, Book One
+    url: https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/issues/new/choose
+    about: Bugs in a game are reported in that game's repository.
+  - name: A bug in Eclipse Saga, Book Two
+    url: https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/issues/new/choose
+    about: Bugs in a game are reported in that game's repository.
+  - name: Report a security problem privately
+    url: https://github.com/jeffrey2leong/Games/security/advisories/new
+    about: Please do not report security problems in a public issue.
+  - name: How to play, the story and the characters
+    url: https://github.com/jeffrey2leong/Games/wiki
+    about: The wiki answers most questions about the games.
