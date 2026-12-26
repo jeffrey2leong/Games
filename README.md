@@ -629,7 +629,7 @@ All characters, names and stories are original.
 
 ## Community
 
-Talk about the games, ask for help and report bugs in [r/JeffreyLeongGames](https://www.reddit.com/r/JeffreyLeongGames/) on Reddit.
+Talk about the games, ask for help and report bugs in [r/JeffreyLeongGames](https://www.reddit.com/r/JeffreyLeongGames/) on Reddit. Eclipse Saga is also on [itch.io](https://jeffrey2leong.itch.io/eclipse-saga), and there is a one-minute [trailer on YouTube](https://youtu.be/hIYVvHLfBlE).
 
 ## Author
 
