@@ -6,6 +6,13 @@ Changes to the main page, the front page of the play link and the wiki, newest f
 - Eclipse Saga, Book Two: [CHANGELOG.md](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/CHANGELOG.md)
 - Eclipse Saga, Book Three: [CHANGELOG.md](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/CHANGELOG.md)
 
+## 26 December 2026: a link from the games to GitHub
+
+- Each book's title screen has one quiet link to this main page, and asks for a star when the book is finished
+- `LICENSE` is the plain MIT text in all four repositories, so GitHub shows the licence by name; the note about the pictures and the sound files is in `NOTICE.md`
+- README, the wiki and the profile show Book One v1.2.2, Book Two v1.2.2 and Book Three v1.0.2
+- The Windows download is built again from the new books
+
 ## 25 December 2026: names of our own
 
 - The three books have names of our own for the things that carried names known from other games: the money is Sol, and the items, the moves and two bosses have new names. The table is in each book's changelog
@@ -37,6 +44,7 @@ Changes to the main page, the front page of the play link and the wiki, newest f
 
 ## Game releases
 
+- 26 December 2026: **Eclipse Saga, Book One v1.2.2, Book Two v1.2.2 and Book Three v1.0.2.** A quiet link from the title screen to the main page on GitHub, and the plain MIT licence file.
 - 25 December 2026: **Eclipse Saga, Book One v1.2.1, Book Two v1.2.1 and Book Three v1.0.1.** Names of our own: Sol for the money, and new names for the items, moves and bosses that carried names known from other games. Saved games keep working. [Book One](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/blob/main/CHANGELOG.md) · [Book Two](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/CHANGELOG.md) · [Book Three](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/CHANGELOG.md)
 - 25 December 2026: **Eclipse Saga, Book Three: The Sixth Element v1.0.0.** The third and last book: five lands above the clouds, two new heroes, an airship, the Dawn light and the Sky Charts. [What is in it](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/CHANGELOG.md)
 - 25 December 2026: **Eclipse Saga, Book One v1.2.0 and Book Two v1.2.0.** The way to Book Three. [Book One](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/blob/main/CHANGELOG.md) · [Book Two](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/CHANGELOG.md)

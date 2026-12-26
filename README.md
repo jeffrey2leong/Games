@@ -11,9 +11,9 @@ No install, no account, no cost. Click and play.
 
 <a href="https://jeffrey2leong.github.io/Games/"><img src="https://img.shields.io/badge/PLAY%20NOW-in%20your%20browser-ffb300?style=for-the-badge" alt="Play now in your browser"></a>
 
-<img src="https://img.shields.io/badge/playable%20now-Book%20One%20v1.2.1-2ea44f?style=flat-square" alt="Playable now: Book One v1.2.1">
-<img src="https://img.shields.io/badge/playable%20now-Book%20Two%20v1.2.1-2ea44f?style=flat-square" alt="Playable now: Book Two v1.2.1">
-<img src="https://img.shields.io/badge/playable%20now-Book%20Three%20v1.0.1-2ea44f?style=flat-square" alt="Playable now: Book Three v1.0.1">
+<img src="https://img.shields.io/badge/playable%20now-Book%20One%20v1.2.2-2ea44f?style=flat-square" alt="Playable now: Book One v1.2.2">
+<img src="https://img.shields.io/badge/playable%20now-Book%20Two%20v1.2.2-2ea44f?style=flat-square" alt="Playable now: Book Two v1.2.2">
+<img src="https://img.shields.io/badge/playable%20now-Book%20Three%20v1.0.2-2ea44f?style=flat-square" alt="Playable now: Book Three v1.0.2">
 <img src="https://img.shields.io/badge/Eclipse%20Saga-three%20books%2C%20all%20out-c8102e?style=flat-square" alt="Eclipse Saga: three books, all out">
 <img src="https://img.shields.io/badge/code-MIT-2ea44f?style=flat-square" alt="Code licence: MIT">
 <img src="https://img.shields.io/badge/built%20with-Claude%20Code-d97757?style=flat-square" alt="Built with Claude Code">
@@ -36,9 +36,9 @@ This is the main page for all my games. **Games** is the root, and every game is
 <b>Games</b>                                       the root · <a href="https://github.com/jeffrey2leong/Games">repository</a> (you are here) · <a href="https://jeffrey2leong.github.io/Games/"><b>PLAY</b>: the front page</a>
 ├── <b>RPG</b>
 │   └── <b>Eclipse Saga</b>                        a turn-based fantasy RPG, told in three books
-│       ├── <b>Book One: The Black Sun</b>         v1.2.1     <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-One">repository</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-One#readme">README</a>
-│       ├── <b>Book Two: The Four Dark Suns</b>    v1.2.1     <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two">repository</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two#readme">README</a>
-│       └── <b>Book Three: The Sixth Element</b>   v1.0.1     <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three">repository</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three#readme">README</a>
+│       ├── <b>Book One: The Black Sun</b>         v1.2.2     <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-One">repository</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-One#readme">README</a>
+│       ├── <b>Book Two: The Four Dark Suns</b>    v1.2.2     <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two">repository</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two#readme">README</a>
+│       └── <b>Book Three: The Sixth Element</b>   v1.0.2     <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three">repository</a> · <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/"><b>PLAY</b></a> · <a href="https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three#readme">README</a>
 └── <b>Wiki</b>                                    one wiki for all the games · <a href="https://github.com/jeffrey2leong/Games/wiki">Home</a> · <a href="https://github.com/jeffrey2leong/Games/wiki/Eclipse-Saga">Eclipse Saga</a> · <a href="#the-wiki">all its pages</a>
 </pre>
 
@@ -54,7 +54,7 @@ This is the main page for all my games. **Games** is the root, and every game is
       <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/"><img src="docs/b1-battle.gif" alt="Book One: a battle with 3D heroes and monsters" width="100%"></a>
       <br><sub>A battle in Book One. Nothing is timed, and every move is named on screen.</sub>
       <h3>Book One: The Black Sun</h3>
-      <b>v1.2.1 · playable</b>
+      <b>v1.2.2 · playable</b>
       <ul>
         <li>An island, a black sun, four shrines and three heroes</li>
         <li>A story in four chapters, told like film with spoken voices</li>
@@ -72,7 +72,7 @@ This is the main page for all my games. **Games** is the root, and every game is
       <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/"><img src="docs/b2-eclipse-saga.gif" alt="Book Two: walking through Dunehaven, talking to Odel, then a 3D battle in the Glass Dunes with the dragon" width="100%"></a>
       <br><sub>Book Two: Dunehaven, a talk with Odel, then a battle in the Glass Dunes.</sub>
       <h3>Book Two: The Four Dark Suns</h3>
-      <b>v1.2.1 · playable</b>
+      <b>v1.2.2 · playable</b>
       <ul>
         <li>Four lands across the sea, under four dark suns</li>
         <li>Each land has a town, two roads, a dungeon and a Shadow Lord</li>
@@ -90,7 +90,7 @@ This is the main page for all my games. **Games** is the root, and every game is
       <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/"><img src="docs/b3-eclipse-saga.gif" alt="Book Three: the title screen, walking through Kitesend, talking to Oriel, a 3D battle on the Long Bridges with the dragon, the map of the Windward Isles, then the airship" width="100%"></a>
       <br><sub>Book Three: Kitesend, a talk with Oriel, a battle on the Long Bridges, the Windward Isles and the airship.</sub>
       <h3>Book Three: The Sixth Element</h3>
-      <b>v1.0.1 · playable</b>
+      <b>v1.0.2 · playable</b>
       <ul>
         <li>Five lands above the clouds, reached by airship</li>
         <li>Each land has a town or a camp, two roads, a dungeon and a Steward to mend</li>
@@ -471,9 +471,9 @@ How to play, from the first click: [How to Play, on the wiki](https://github.com
 
 ## Roadmap
 
-- **Out:** Eclipse Saga, Book One: The Black Sun (v1.2.1) · [play](https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/) · [changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/blob/main/CHANGELOG.md)
-- **Out:** Eclipse Saga, Book Two: The Four Dark Suns (v1.2.1) · [play](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/) · [changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/CHANGELOG.md)
-- **Out:** Eclipse Saga, Book Three: The Sixth Element (v1.0.1) · [play](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/) · [changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/CHANGELOG.md)
+- **Out:** Eclipse Saga, Book One: The Black Sun (v1.2.2) · [play](https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/) · [changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/blob/main/CHANGELOG.md)
+- **Out:** Eclipse Saga, Book Two: The Four Dark Suns (v1.2.2) · [play](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/) · [changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two/blob/main/CHANGELOG.md)
+- **Out:** Eclipse Saga, Book Three: The Sixth Element (v1.0.2) · [play](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/) · [changelog](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three/blob/main/CHANGELOG.md)
 - Then games in other categories.
 
 Each game keeps its own list of changes and its releases. Changes to this page, the front page and the wiki are in [CHANGELOG.md](CHANGELOG.md).
