@@ -12,6 +12,7 @@ Changes to the main page, the front page of the play link and the wiki, newest f
 - `LICENSE` is the plain MIT text in all four repositories, so GitHub shows the licence by name; the note about the pictures and the sound files is in `NOTICE.md`
 - README, the wiki and the profile show Book One v1.2.2, Book Two v1.2.2 and Book Three v1.0.2
 - The Windows download is built again from the new books
+- README has a Community section with the Reddit community, r/JeffreyLeongGames
 
 ## 25 December 2026: names of our own
 

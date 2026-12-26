@@ -627,6 +627,10 @@ Each game also runs from its own repository. Download or clone it and follow "Ru
 
 All characters, names and stories are original.
 
+## Community
+
+Talk about the games, ask for help and report bugs in [r/JeffreyLeongGames](https://www.reddit.com/r/JeffreyLeongGames/) on Reddit.
+
 ## Author
 
 **Jeffrey Leong** · [@jeffrey2leong](https://github.com/jeffrey2leong)
